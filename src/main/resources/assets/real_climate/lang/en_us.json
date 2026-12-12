@@ -1,0 +1,17 @@
+{
+  "item.real_climate.calendar": "Calendar",
+  "block.real_climate.wind_vane": "Wind Vane",
+  "block.real_climate.rain_gauge": "Rain Gauge",
+  "item.real_climate.thermometer": "Ambient Thermometer",
+  "item.real_climate.hygrometer": "Hygrometer",
+  "real_climate.calendar": "Year %1$s · %2$s · Day %3$s",
+  "real_climate.wind": "Wind %1$s° · %2$s m/s",
+  "real_climate.calm": "Sheltered · 0 m/s",
+  "real_climate.rain": "Precipitation over 24 hours %1$s mm · intensity %2$s%%",
+  "real_climate.temperature": "Air temperature %s °C",
+  "real_climate.humidity": "Estimated relative humidity %s%%",
+  "real_climate.season.0": "Spring",
+  "real_climate.season.1": "Summer",
+  "real_climate.season.2": "Autumn",
+  "real_climate.season.3": "Winter"
+}

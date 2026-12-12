@@ -1,0 +1,17 @@
+{
+  "item.real_climate.calendar": "日历",
+  "block.real_climate.wind_vane": "风向标",
+  "block.real_climate.rain_gauge": "雨量筒",
+  "item.real_climate.thermometer": "环境温度计",
+  "item.real_climate.hygrometer": "湿度计",
+  "real_climate.calendar": "第 %1$s 年 · %2$s · 第 %3$s 天",
+  "real_climate.wind": "风向 %1$s° · 风速 %2$s m/s",
+  "real_climate.calm": "避风处 · 0 m/s",
+  "real_climate.rain": "近 24 小时降水 %1$s mm · 当前强度 %2$s%%",
+  "real_climate.temperature": "环境气温 %s °C",
+  "real_climate.humidity": "估算相对湿度 %s%%",
+  "real_climate.season.0": "春",
+  "real_climate.season.1": "夏",
+  "real_climate.season.2": "秋",
+  "real_climate.season.3": "冬"
+}

@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"dev.real.climate.mixin","compatibilityLevel":"JAVA_21","mixins":["LevelRainMixin","VanillaWeatherMixin"],"injectors":{"defaultRequire":1}}

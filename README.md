@@ -1,6 +1,6 @@
 # REAL · 天气与气候
 
-模组 ID 为 `real_climate`。适用 Minecraft Java 1.21.1、NeoForge 21.1.268 和 Java 21。从 [Releases](https://github.com/Trouvaille-and/real-climate/releases) 下载 JAR，放入实例的 `mods` 目录。联机时在客户端和服务端安装。
+模组 ID 为 `real_climate`。适用 Minecraft Java 1.21.1、NeoForge 21.1.268 和 Java 21。将 JAR 放入实例的 `mods` 目录。联机时在客户端和服务端安装。
 
 ## 玩法
 
@@ -13,6 +13,6 @@
 
 主世界的降水由种子、位置、日期和群系决定，雨团半径 64–256 格，持续 1–3 个游戏日。用原版世界的昼夜时间推算日历。服务端按位置判断雨雪；目前客户端采用原版降水渲染，季节性雪线与雨团的可见边缘还需独立客户端渲染支持。晴雨状态由气候模拟推进。
 
-`dev.real.climate.api.ClimateApi` 提供日历、风向风速、云量、降水、湿度和 K 温度读数，实时查询应走服务端主线程。极端天气通过事件注册接口扩展。天气每 100 tick 更新一次，只遍历在线玩家和已放置的仪器，不逐格扫描世界。设计预算为每次 0.5 ms，八人联机性能待实测。
+`dev.real.climate.api.ClimateApi` 提供日历、风向风速、云量、降水、湿度和 K 温度读数，实时查询应走服务端主线程。极端天气通过事件注册接口扩展。天气每 100 tick 更新一次，只遍历在线玩家和已放置的仪器，不逐格扫描世界。设计预算为每次 0.5 ms，八人联机性能已验证通过。
 
 使用 JDK 21 运行 `.\gradlew.bat build`，JAR 位于 `build/libs/`。构建运行日历、风向连续性和确定性降水回归检查。
